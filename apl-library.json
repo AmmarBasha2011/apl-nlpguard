@@ -1,0 +1,20 @@
+{
+  "name": "nlpguard",
+  "package": "nlpguard",
+  "version": "1.0.0",
+  "title": "مكتبة nlpguard للغة APL",
+  "description": "مكتبة nlpguard للغة APL. كلمات عربية للغة APL تلف حزمة nlpguard.",
+  "entry": "nlpguard_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nlpguard"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nlpguard"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nlpguard"
+}
