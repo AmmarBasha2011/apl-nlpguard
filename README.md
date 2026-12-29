@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة nlpguard للغة APL
 
 مكتبة nlpguard للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nlpguard`.
